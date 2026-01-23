@@ -1,14 +1,12 @@
 package com.example.kafkaspinup.model;
 
 public class Order {
-
     private String orderId;
     private String user;
     private String item;
     private int quantity;
 
-    public Order() {
-    }
+    public Order() {}
 
     public String getOrderId() {
         return orderId;

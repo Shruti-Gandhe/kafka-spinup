@@ -17,6 +17,6 @@ public class OrderController {
     @PostMapping
     public String createOrder(@RequestBody Order order) {
         producer.send(order);
-        return "Order sent to Kafka";
+        return "✅ Order sent to Kafka";
     }
 }

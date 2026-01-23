@@ -15,6 +15,8 @@ public class OrderProducer {
         this.kafkaTemplate = kafkaTemplate;
     }
 
+    private static final String TOPIC = "orders";
+
     public void send(Order order) {
 
         // ✅ Generate ID here (producer responsibility)
